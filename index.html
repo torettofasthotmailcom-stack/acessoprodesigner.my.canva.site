@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Acesse o Canva Pro por apenas R$ 5,50 por 30 dias ou R$ 55 vitalício. Acesso via convite privado, projetos 100% privados, sem precisar da sua senha.">
+<meta property="og:title" content="Canva Pro por R$ 5,50 — Acesso via Convite Privado">
+<meta property="og:description" content="Tenha todos os recursos premium do Canva Pro por muito menos que a assinatura oficial. Acesso rápido via WhatsApp.">
+<title>Canva Pro por R$ 5,50 — Acesso via Convite Privado</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --purple: #7c3aed;
+    --purple-dark: #5b21b6;
+    --cyan: #06b6d4;
+    --green: #10b981;
+    --wa-green: #25d366;
+    --wa-dark: #1aad54;
+    --gold: #f59e0b;
+    --dark-bg: #0f0c29;
+    --mid-bg: #302b63;
+    --end-bg: #24243e;
+    --light-bg: #f8f9ff;
+    --text-light: #e2e8f0;
+    --text-muted: #94a3b8;
+    --red-dark: #7f1d1d;
+    --white: #ffffff;
+    --card-shadow: 0 8px 32px rgba(0,0,0,0.12);
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+    background: var(--dark-bg);
+    color: #1e1b4b;
+    overflow-x: hidden;
+  }
+
+  /* ── URGENCY BAR ── */
+  .urgency-bar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    background: var(--purple);
+    color: #fff;
+    text-align: center;
+    padding: 10px 16px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+  }
+
+  body { padding-top: 40px; }
+
+  /* ── BUTTONS ── */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 16px 28px;
+    border-radius: 50px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 0.95rem;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    white-space: nowrap;
+    line-height: 1;
+  }
+  .btn-wa {
+    background: var(--wa-green);
+    color: #fff;
+    box-shadow: 0 4px 20px rgba(37,211,102,0.4);
+  }
+  .btn-wa:hover { background: var(--wa-dark); transform: translateY(-2px); box-shadow: 0 8px 28px rgba(37,211,102,0.5); }
+  .btn-purple {
+    background: var(--purple);
+    color: #fff;
+    box-shadow: 0 4px 20px rgba(124,58,237,0.4);
+  }
+  .btn-purple:hover { background: var(--purple-dark); transform: translateY(-2px); box-shadow: 0 8px 28px rgba(124,58,237,0.5); }
+
+  .btn-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    justify-content: center;
+    margin-top: 32px;
+  }
+
+  /* ── HERO ── */
+  .hero {
+    background: linear-gradient(135deg, var(--dark-bg) 0%, var(--mid-bg) 50%, var(--end-bg) 100%);
+    padding: 80px 20px 72px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    width: 600px; height: 600px;
+    background: radial-gradient(circle, rgba(124,58,237,0.2) 0%, transparent 70%);
+    top: -100px; left: 50%; transform: translateX(-50%);
+    pointer-events: none;
+  }
+  .hero-content { position: relative; max-width: 780px; margin: 0 auto; }
+
+  .hero h1 {
+    font-size: clamp(2rem, 6vw, 3.6rem);
+    font-weight: 800;
+    color: #fff;
+    line-height: 1.15;
+    margin-bottom: 20px;
+    letter-spacing: -0.02em;
+  }
+  .hero h1 span { color: var(--gold); }
+
+  .hero-sub {
+    font-size: clamp(1rem, 2.5vw, 1.2rem);
+    color: var(--text-light);
+    margin-bottom: 14px;
+    line-height: 1.6;
+  }
+  .hero-sup {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    margin-bottom: 24px;
+    line-height: 1.6;
+  }
+
+  .hero-bullets {
+    list-style: none;
+    text-align: left;
+    display: inline-block;
+    margin: 0 auto 8px;
+  }
+  .hero-bullets li {
+    color: var(--text-light);
+    font-size: 0.93rem;
+    padding: 5px 0;
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .security-note {
+    margin-top: 18px;
+    font-size: 0.8rem;
+    color: var(--text-muted);
+  }
+
+  /* ── SECTION SHARED ── */
+  .section { padding: 72px 20px; }
+  .section-dark {
+    background: linear-gradient(135deg, var(--dark-bg) 0%, var(--mid-bg) 50%, var(--end-bg) 100%);
+  }
+  .section-white { background: var(--white); }
+  .section-light { background: var(--light-bg); }
+
+  .section-title {
+    font-size: clamp(1.6rem, 4vw, 2.4rem);
+    font-weight: 800;
+    text-align: center;
+    margin-bottom: 16px;
+    letter-spacing: -0.02em;
+  }
+  .section-title.light { color: #fff; }
+  .section-title.dark { color: #1e1b4b; }
+
+  .section-text {
+    text-align: center;
+    max-width: 640px;
+    margin: 0 auto 48px;
+    font-size: 1rem;
+    line-height: 1.7;
+  }
+  .section-text.light { color: var(--text-muted); }
+  .section-text.dark { color: #475569; }
+
+  /* ── PAIN SECTION ── */
+  .pain-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 18px;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  .pain-card {
+    background: #1e1b4b;
+    color: var(--text-light);
+    border-radius: 16px;
+    padding: 22px 24px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    box-shadow: var(--card-shadow);
+  }
+
+  /* ── BENEFITS ── */
+  .benefit-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+    max-width: 960px;
+    margin: 0 auto;
+  }
+  .benefit-card {
+    background: #fff;
+    border-radius: 20px;
+    padding: 28px 24px;
+    box-shadow: var(--card-shadow);
+    border-top: 4px solid var(--purple);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .benefit-card:nth-child(even) { border-top-color: var(--cyan); }
+  .benefit-card:hover { transform: translateY(-4px); box-shadow: 0 16px 48px rgba(0,0,0,0.15); }
+  .benefit-icon { font-size: 2rem; margin-bottom: 12px; }
+  .benefit-card h3 { font-size: 1rem; font-weight: 700; color: #1e1b4b; margin-bottom: 8px; }
+  .benefit-card p { font-size: 0.88rem; color: #64748b; line-height: 1.6; }
+
+  /* ── PLANS ── */
+  .plans-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+    max-width: 760px;
+    margin: 0 auto;
+    align-items: start;
+  }
+  .plan-card {
+    background: #fff;
+    border-radius: 20px;
+    padding: 32px 28px;
+    box-shadow: var(--card-shadow);
+    border-top: 5px solid var(--purple);
+    position: relative;
+    text-align: center;
+  }
+  .plan-card.featured {
+    border-top: 5px solid var(--gold);
+    box-shadow: 0 12px 48px rgba(245,158,11,0.25);
+    transform: scale(1.03);
+  }
+  .badge-best {
+    position: absolute;
+    top: -16px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--gold);
+    color: #fff;
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 6px 18px;
+    border-radius: 50px;
+    white-space: nowrap;
+    animation: pulse 2s ease-in-out infinite;
+    box-shadow: 0 4px 16px rgba(245,158,11,0.4);
+  }
+  @keyframes pulse {
+    0%, 100% { box-shadow: 0 4px 16px rgba(245,158,11,0.4); }
+    50% { box-shadow: 0 4px 28px rgba(245,158,11,0.7); transform: translateX(-50%) scale(1.04); }
+  }
+  .plan-name { font-size: 1.1rem; font-weight: 700; color: #1e1b4b; margin-bottom: 12px; margin-top: 10px; }
+  .plan-price { font-size: 3rem; font-weight: 800; color: var(--purple); line-height: 1; }
+  .plan-price-sub { font-size: 0.82rem; color: #94a3b8; margin-bottom: 20px; }
+  .plan-features { list-style: none; text-align: left; margin-bottom: 24px; }
+  .plan-features li { font-size: 0.88rem; color: #475569; padding: 5px 0; display: flex; align-items: flex-start; gap: 8px; }
+
+  /* ── COMPARISON TABLE ── */
+  .compare-table {
+    width: 100%;
+    max-width: 700px;
+    margin: 0 auto 28px;
+    border-collapse: collapse;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: var(--card-shadow);
+  }
+  .compare-table thead { background: var(--purple); color: #fff; }
+  .compare-table th, .compare-table td {
+    padding: 16px 20px;
+    text-align: left;
+    font-size: 0.9rem;
+  }
+  .compare-table tbody tr:nth-child(even) { background: #f1f5f9; }
+  .compare-table tbody tr:nth-child(odd) { background: #fff; }
+  .compare-table td:last-child { font-weight: 700; color: var(--purple); }
+  .compare-note { text-align: center; max-width: 600px; margin: 0 auto; font-size: 0.9rem; color: #64748b; line-height: 1.7; }
+
+  /* ── PRIVACY ── */
+  .privacy-bullets { list-style: none; max-width: 480px; margin: 0 auto; }
+  .privacy-bullets li {
+    color: var(--text-light);
+    font-size: 0.97rem;
+    padding: 8px 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+  }
+  .privacy-bullets li:last-child { border-bottom: none; }
+
+  /* ── HOW IT WORKS ── */
+  .steps {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  .step {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 12px;
+    flex: 1;
+    min-width: 130px;
+    max-width: 160px;
+  }
+  .step-num {
+    width: 52px; height: 52px;
+    border-radius: 50%;
+    background: var(--purple);
+    color: #fff;
+    font-weight: 800;
+    font-size: 1.3rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 16px rgba(124,58,237,0.4);
+    flex-shrink: 0;
+  }
+  .step p { font-size: 0.85rem; color: #475569; line-height: 1.5; font-weight: 600; }
+
+  /* ── SCARCITY ── */
+  .scarcity { background: var(--red-dark); padding: 72px 20px; text-align: center; }
+  .scarcity h2 { color: #fff; font-size: clamp(1.6rem, 4vw, 2.4rem); font-weight: 800; margin-bottom: 16px; }
+  .scarcity p { color: #fca5a5; max-width: 580px; margin: 0 auto 32px; font-size: 1rem; line-height: 1.7; }
+
+  /* ── TESTIMONIALS ── */
+  .testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .testimonial-card {
+    background: #dcfce7;
+    border-radius: 16px;
+    padding: 22px 22px;
+    position: relative;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.07);
+  }
+  .testimonial-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 20px;
+    width: 0; height: 0;
+    border-left: 10px solid transparent;
+    border-right: 10px solid transparent;
+    border-bottom: 12px solid #dcfce7;
+    top: -12px;
+  }
+  .testimonial-card p { font-size: 0.95rem; color: #1a2e1a; font-weight: 600; margin-bottom: 12px; }
+  .testimonial-card .author { font-size: 0.78rem; color: #16a34a; font-weight: 700; }
+
+  /* ── SUPPORT ── */
+  .support-shield {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 24px;
+    background: #f0fdf4;
+    border: 2px solid #bbf7d0;
+    border-radius: 12px;
+    padding: 16px 24px;
+    max-width: 500px;
+    margin: 24px auto 0;
+    font-size: 0.93rem;
+    color: #166534;
+    font-weight: 600;
+  }
+
+  /* ── FAQ ── */
+  .faq-list { max-width: 720px; margin: 0 auto; }
+  .faq-item { border-bottom: 1px solid #e2e8f0; }
+  .faq-question {
+    width: 100%;
+    text-align: left;
+    background: none;
+    border: none;
+    padding: 20px 0;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.97rem;
+    font-weight: 600;
+    color: #1e1b4b;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+  }
+  .faq-question:hover { color: var(--purple); }
+  .faq-icon {
+    width: 24px; height: 24px;
+    border-radius: 50%;
+    background: var(--purple);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+    font-weight: 700;
+    flex-shrink: 0;
+    transition: transform 0.3s ease;
+  }
+  .faq-item.open .faq-icon { transform: rotate(45deg); }
+  .faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.35s ease, padding 0.3s ease;
+    font-size: 0.9rem;
+    color: #64748b;
+    line-height: 1.7;
+  }
+  .faq-item.open .faq-answer { max-height: 200px; padding-bottom: 20px; }
+
+  /* ── CTA FINAL ── */
+  .cta-final {
+    background: linear-gradient(135deg, var(--dark-bg) 0%, var(--mid-bg) 50%, var(--end-bg) 100%);
+    padding: 80px 20px;
+    text-align: center;
+  }
+  .cta-final h2 { color: #fff; font-size: clamp(1.8rem, 4vw, 2.8rem); font-weight: 800; margin-bottom: 14px; }
+  .cta-final p { color: var(--text-muted); max-width: 580px; margin: 0 auto; font-size: 1rem; line-height: 1.7; }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--dark-bg);
+    border-top: 1px solid rgba(255,255,255,0.06);
+    padding: 28px 20px;
+    text-align: center;
+    font-size: 0.78rem;
+    color: #4b5563;
+    line-height: 1.7;
+  }
+
+  /* ── RESPONSIVENESS ── */
+  @media (max-width: 600px) {
+    .btn { font-size: 0.85rem; padding: 14px 22px; }
+    .plan-card.featured { transform: none; }
+    .steps { flex-direction: column; align-items: center; }
+    .step { flex-direction: row; text-align: left; max-width: 100%; min-width: unset; width: 100%; }
+    .compare-table th, .compare-table td { padding: 12px 12px; font-size: 0.78rem; }
+  }
+</style>
+</head>
+<body>
+
+<!-- 1. URGENCY BAR -->
+<div class="urgency-bar">
+  ⚡ Oferta por tempo limitado — Canva Pro a partir de R$ 5,50 · Vagas limitadas
+</div>
+
+<!-- 2. HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <h1>CANVA PRO POR MENOS<br>DE UM <span>CAFÉ</span> ☕</h1>
+    <p class="hero-sub">Tenha acesso aos recursos premium do Canva Pro por apenas <strong>R$ 5,50</strong> por 30 dias<br>ou escolha o acesso vitalício por <strong>R$ 55</strong>.</p>
+    <p class="hero-sup">Remova fundos, use templates premium, kit de marca, elementos exclusivos e crie artes profissionais para Instagram, TikTok, negócios, apresentações e muito mais.</p>
+    <ul class="hero-bullets">
+      <li>✅ Acesso rápido via convite privado</li>
+      <li>✅ Projetos 100% privados</li>
+      <li>✅ Você acessa com sua própria conta</li>
+      <li>✅ Sem mensalidade cara</li>
+      <li>✅ Ideal para criadores, designers, social media e empreendedores</li>
+    </ul>
+    <div class="btn-group">
+      <a class="btn btn-wa" href="https://wa.me/5511982700402?text=Ol%C3%A1%2C%20quero%20comprar%20o%20Canva%20Pro%2030%20dias%20por%20R$5%2C50.%20Como%20fa%C3%A7o%20para%20garantir%20meu%20acesso%3F" target="_blank" rel="noopener">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.124.558 4.119 1.535 5.853L0 24l6.335-1.652A11.942 11.942 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.808 9.808 0 01-5.012-1.376l-.36-.214-3.732.973.997-3.648-.235-.374A9.785 9.785 0 012.182 12C2.182 6.57 6.57 2.182 12 2.182c5.43 0 9.818 4.388 9.818 9.818 0 5.43-4.388 9.818-9.818 9.818z"/></svg>
+        QUERO 30 DIAS POR R$ 5,50
+      </a>
+      <a class="btn btn-purple" href="https://wa.me/5511982700402?text=Ol%C3%A1%2C%20quero%20comprar%20o%20Canva%20Pro%20vitalício%20por%20R$55.%20Como%20fa%C3%A7o%20para%20garantir%20meu%20acesso%3F" target="_blank" rel="noopener">
+        👑 QUERO VITALÍCIO POR R$ 55
+      </a>
+    </div>
+    <p class="security-note">🔒 Sem precisar passar sua senha · Projetos privados · Suporte na ativação</p>
+  </div>
+</section>
+
+<!-- 3. DOR -->
+<section class="section section-white">
+  <h2 class="section-title dark">Você já ficou travado no Canva porque o recurso era Pro?</h2>
+  <p class="section-text dark">Isso acontece com quem usa o plano gratuito. O Canva Pro libera tudo que você precisa para criar artes bonitas, rápidas e profissionais — por muito menos do que a assinatura oficial.</p>
+  <div class="pain-cards">
+    <div class="pain-card">❌ Travado em elementos e templates bloqueados</div>
+    <div class="pain-card">❌ Sem conseguir remover fundo das imagens</div>
+    <div class="pain-card">❌ Criações simples enquanto concorrentes parecem profissionais</div>
+    <div class="pain-card">❌ Pagando caro demais pela assinatura oficial</div>
+  </div>
+</section>
+
+<!-- 4. BENEFÍCIOS -->
+<section class="section section-dark">
+  <h2 class="section-title light">O que você libera com o Canva Pro</h2>
+  <p class="section-text light">Todos os recursos premium desbloqueados para você criar sem limites.</p>
+  <div class="benefit-grid">
+    <div class="benefit-card">
+      <div class="benefit-icon">🖼️</div>
+      <h3>Removedor de Fundo</h3>
+      <p>Remova o fundo de fotos em segundos para anúncios, posts e produtos.</p>
+    </div>
+    <div class="benefit-card">
+      <div class="benefit-icon">🎨</div>
+      <h3>Templates Premium</h3>
+      <p>Acesse modelos prontos para posts, stories, apresentações, cardápios, convites e banners.</p>
+    </div>
+    <div class="benefit-card">
+      <div class="benefit-icon">✨</div>
+      <h3>Elementos Premium</h3>
+      <p>Use ícones, imagens, vídeos, fontes e animações exclusivas nas suas artes.</p>
+    </div>
+    <div class="benefit-card">
+      <div class="benefit-icon">🏷️</div>
+      <h3>Kit de Marca</h3>
+      <p>Organize cores, fontes e identidade visual para criações mais profissionais.</p>
+    </div>
+    <div class="benefit-card">
+      <div class="benefit-icon">⚡</div>
+      <h3>Agilidade na Criação</h3>
+      <p>Crie artes em minutos sem depender de designer para tudo.</p>
+    </div>
+    <div class="benefit-card">
+      <div class="benefit-icon">💰</div>
+      <h3>Ideal para Vender Mais</h3>
+      <p>Perfeito para Instagram, TikTok Shop, delivery, estética, barbearia, clínica e lojas.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 5. PLANOS -->
+<section class="section section-white">
+  <h2 class="section-title dark">Escolha seu acesso</h2>
+  <p class="section-text dark">Dois planos pensados para diferentes necessidades. Ambos com acesso completo ao Canva Pro.</p>
+  <div class="plans-grid">
+    <!-- 30 dias -->
+    <div class="plan-card">
+      <div class="plan-name">Canva Pro 30 Dias</div>
+      <div class="plan-price">R$ 5,50</div>
+      <div class="plan-price-sub">por 30 dias de acesso</div>
+      <ul class="plan-features">
+        <li>✅ 30 dias de acesso</li>
+        <li>✅ Recursos Pro liberados</li>
+        <li>✅ Convite privado</li>
+        <li>✅ Projetos privados</li>
+        <li>✅ Suporte na ativação</li>
+      </ul>
+      <a class="btn btn-wa" style="width:100%;justify-content:center;" href="https://wa.me/5511982700402?text=Ol%C3%A1%2C%20quero%20comprar%20o%20Canva%20Pro%2030%20dias%20por%20R$5%2C50.%20Pode%20me%20enviar%20as%20informa%C3%A7%C3%B5es%3F" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.124.558 4.119 1.535 5.853L0 24l6.335-1.652A11.942 11.942 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.808 9.808 0 01-5.012-1.376l-.36-.214-3.732.973.997-3.648-.235-.374A9.785 9.785 0 012.182 12C2.182 6.57 6.57 2.182 12 2.182c5.43 0 9.818 4.388 9.818 9.818 0 5.43-4.388 9.818-9.818 9.818z"/></svg>
+        QUERO 30 DIAS
+      </a>
+    </div>
+    <!-- Vitalício -->
+    <div class="plan-card featured">
+      <div class="badge-best">⭐ MAIS VENDIDO — Melhor custo-benefício</div>
+      <div class="plan-name" style="margin-top:24px;">Canva Pro Vitalício</div>
+      <div class="plan-price" style="color:var(--gold);">R$ 55</div>
+      <div class="plan-price-sub">acesso duradouro sem mensalidade</div>
+      <ul class="plan-features">
+        <li>✅ Acesso vitalício</li>
+        <li>✅ Recursos Pro liberados</li>
+        <li>✅ Convite privado</li>
+        <li>✅ Projetos privados</li>
+        <li>✅ Ideal para uso frequente</li>
+        <li>✅ Suporte na ativação</li>
+      </ul>
+      <a class="btn btn-purple" style="width:100%;justify-content:center;" href="https://wa.me/5511982700402?text=Ol%C3%A1%2C%20quero%20comprar%20o%20Canva%20Pro%20vitalício%20por%20R$55.%20Pode%20me%20enviar%20as%20informa%C3%A7%C3%B5es%3F" target="_blank" rel="noopener">
+        👑 QUERO VITALÍCIO
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- 6. COMPARAÇÃO -->
+<section class="section section-light">
+  <h2 class="section-title dark">Veja qual plano combina com você</h2>
+  <table class="compare-table">
+    <thead>
+      <tr>
+        <th>Plano</th>
+        <th>Indicado para</th>
+        <th>Valor</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Canva Pro 30 dias</strong></td>
+        <td>Quem quer testar ou usar por pouco tempo</td>
+        <td>R$ 5,50</td>
+      </tr>
+      <tr>
+        <td><strong>Canva Pro Vitalício ⭐</strong></td>
+        <td>Quem usa Canva todo mês e quer economizar</td>
+        <td>R$ 55</td>
+      </tr>
+    </tbody>
+  </table>
+  <p class="compare-note">Se você usa Canva com frequência, o vitalício é a melhor escolha. Se quer apenas testar ou criar por alguns dias, escolha os 30 dias.</p>
+</section>
+
+<!-- 7. PRIVACIDADE -->
+<section class="section section-dark" style="text-align:center;">
+  <h2 class="section-title light">Seus projetos continuam privados</h2>
+  <p class="section-text light">O acesso é feito por convite privado. Você não precisa informar sua senha. Suas criações continuam sendo suas, visíveis apenas para você.</p>
+  <ul class="privacy-bullets">
+    <li>🔒 Você não entrega senha</li>
+    <li>🔒 Você não perde seus projetos</li>
+    <li>🔒 Você acessa com sua própria conta</li>
+    <li>🔒 O que você cria continua privado</li>
+  </ul>
+</section>
+
+<!-- 8. COMO FUNCIONA -->
+<section class="section section-white">
+  <h2 class="section-title dark">Como receber seu acesso</h2>
+  <p class="section-text dark">Processo simples e rápido em 5 passos.</p>
+  <div class="steps">
+    <div class="step">
+      <div class="step-num">1</div>
+      <p>Escolha o plano desejado</p>
+    </div>
+    <div class="step">
+      <div class="step-num">2</div>
+      <p>Clique no botão</p>
+    </div>
+    <div class="step">
+      <div class="step-num">3</div>
+      <p>Envie a mensagem automática no WhatsApp</p>
+    </div>
+    <div class="step">
+      <div class="step-num">4</div>
+      <p>Realize o pagamento</p>
+    </div>
+    <div class="step">
+      <div class="step-num">5</div>
+      <p>Receba as instruções e ative seu acesso</p>
+    </div>
+  </div>
+</section>
+
+<!-- 9. ESCASSEZ -->
+<section class="scarcity">
+  <h2>⚠️ Atenção: vagas limitadas</h2>
+  <p>Esse acesso é feito por convite privado, por isso as vagas podem acabar a qualquer momento. Quem garantir primeiro recebe as instruções antes.</p>
+  <div class="btn-group">
+    <a class="btn btn-wa" href="https://wa.me/5511982700402?text=Ol%C3%A1%2C%20quero%20garantir%20o%20Canva%20Pro%2030%20dias%20por%20R$5%2C50.%20Ainda%20tem%20vaga%3F" target="_blank" rel="noopener">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.124.558 4.119 1.535 5.853L0 24l6.335-1.652A11.942 11.942 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.808 9.808 0 01-5.012-1.376l-.36-.214-3.732.973.997-3.648-.235-.374A9.785 9.785 0 012.182 12C2.182 6.57 6.57 2.182 12 2.182c5.43 0 9.818 4.388 9.818 9.818 0 5.43-4.388 9.818-9.818 9.818z"/></svg>
+      GARANTIR 30 DIAS POR R$ 5,50
+    </a>
+    <a class="btn btn-purple" href="https://wa.me/5511982700402?text=Ol%C3%A1%2C%20quero%20garantir%20o%20Canva%20Pro%20vitalício%20por%20R$55.%20Ainda%20tem%20vaga%3F" target="_blank" rel="noopener">
+      👑 GARANTIR VITALÍCIO POR R$ 55
+    </a>
+  </div>
+</section>
+
+<!-- 10. PROVA SOCIAL -->
+<section class="section section-white">
+  <h2 class="section-title dark">Quem usa Canva Pro cria com muito mais facilidade</h2>
+  <p class="section-text dark">O Canva Pro ajuda milhares de criadores a produzirem posts, banners, stories, apresentações, cardápios e materiais profissionais de forma rápida.</p>
+  <div class="testimonials-grid">
+    <div class="testimonial-card">
+      <p>"Ativou certinho, muito obrigado! 🙌"</p>
+      <div class="author">@usuario1</div>
+    </div>
+    <div class="testimonial-card">
+      <p>"Funcionou aqui, valeu demais pelo acesso 👏"</p>
+      <div class="author">@usuario2</div>
+    </div>
+    <div class="testimonial-card">
+      <p>"Que investimento bom, já tô usando bastante 🔥"</p>
+      <div class="author">@usuario3</div>
+    </div>
+  </div>
+</section>
+
+<!-- 11. SUPORTE -->
+<section class="section section-light" style="text-align:center;">
+  <h2 class="section-title dark">Compra simples e suporte na ativação</h2>
+  <p class="section-text dark">Após escolher o plano e realizar o pagamento, você recebe o passo a passo completo pelo WhatsApp. Se tiver qualquer dificuldade, você tem suporte para conseguir ativar o acesso corretamente.</p>
+  <div class="support-shield">
+    🛡️ Você recebe suporte na ativação do acesso contratado.
+  </div>
+</section>
+
+<!-- 12. FAQ -->
+<section class="section section-white">
+  <h2 class="section-title dark">Perguntas Frequentes</h2>
+  <p class="section-text dark" style="margin-bottom:32px;">Tire suas dúvidas antes de comprar.</p>
+  <div class="faq-list">
+    <div class="faq-item">
+      <button class="faq-question">
+        ❓ Preciso passar minha senha?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">Não. O acesso é feito por convite privado. Sua senha não é solicitada.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question">
+        ❓ Meus projetos ficam visíveis para outras pessoas?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">Não. Seus projetos continuam privados dentro da sua conta.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question">
+        ❓ O acesso é imediato?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">Após o pagamento e envio das informações necessárias, você recebe as instruções para ativação.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question">
+        ❓ Posso usar no celular e computador?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">Sim. Você acessa o Canva normalmente pelo app ou navegador.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question">
+        ❓ O plano de R$ 5,50 dura quanto tempo?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">30 dias de acesso com recursos Pro liberados.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question">
+        ❓ Como faço para comprar?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">Clique no botão do plano desejado e fale pelo WhatsApp. É rápido e simples.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question">
+        ❓ Tem suporte?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">Sim. Você recebe suporte para ativação do acesso.</div>
+    </div>
+  </div>
+</section>
+
+<!-- 13. CTA FINAL -->
+<section class="cta-final">
+  <h2>Escolha seu Canva Pro agora</h2>
+  <p>Comece hoje a criar artes mais bonitas, profissionais e rápidas usando os recursos premium do Canva Pro.</p>
+  <div class="btn-group">
+    <a class="btn btn-wa" href="https://wa.me/5511982700402?text=Ol%C3%A1%2C%20quero%20comprar%20o%20Canva%20Pro%2030%20dias%20por%20R$5%2C50.%20Pode%20me%20passar%20os%20dados%20para%20pagamento%3F" target="_blank" rel="noopener">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.124.558 4.119 1.535 5.853L0 24l6.335-1.652A11.942 11.942 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.808 9.808 0 01-5.012-1.376l-.36-.214-3.732.973.997-3.648-.235-.374A9.785 9.785 0 012.182 12C2.182 6.57 6.57 2.182 12 2.182c5.43 0 9.818 4.388 9.818 9.818 0 5.43-4.388 9.818-9.818 9.818z"/></svg>
+      QUERO 30 DIAS POR R$ 5,50
+    </a>
+    <a class="btn btn-purple" href="https://wa.me/5511982700402?text=Ol%C3%A1%2C%20quero%20comprar%20o%20Canva%20Pro%20vitalício%20por%20R$55.%20Pode%20me%20passar%20os%20dados%20para%20pagamento%3F" target="_blank" rel="noopener">
+      👑 QUERO VITALÍCIO POR R$ 55
+    </a>
+  </div>
+</section>
+
+<!-- 14. RODAPÉ -->
+<footer>
+  <p>Este serviço oferece acesso via convite privado. Não solicitamos senha.<br>
+  As condições de acesso, prazo e modalidade são informadas antes da compra pelo WhatsApp.</p>
+</footer>
+
+<script>
+  // FAQ Accordion
+  document.querySelectorAll('.faq-question').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = btn.closest('.faq-item');
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(i => i.classList.remove('open'));
+      if (!isOpen) item.classList.add('open');
+    });
+  });
+</script>
+</body>
+</html>
